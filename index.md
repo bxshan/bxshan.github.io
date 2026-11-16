@@ -233,6 +233,7 @@ title: Boxuan Shan Resume
   ➤
 </a>
 </strong>
+<span>September 2024 – Present</span>
 </div>
 
 <div class="subtext">
@@ -267,6 +268,7 @@ title: Boxuan Shan Resume
   ➤
 </a>
 </strong>
+<span>September 2026 – Present</span>
 </div>
 
 <div class="subtext">
@@ -279,6 +281,7 @@ title: Boxuan Shan Resume
 
 <div class="row">
 <strong>National Chinese Honor Society (NCHS) — Officer</strong>
+<span>September 2024 – Present</span>
 </div>
 
 <div class="subtext">
@@ -298,6 +301,7 @@ title: Boxuan Shan Resume
   ➤
 </a>
 </strong>
+<span>October 2025 – Present</span>
 </div>
 
 <div class="subtext">
