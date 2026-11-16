@@ -100,10 +100,16 @@ title: Boxuan Shan Resume
 <span>XM511 Linear Algebra</span>
 <span>Spring 2026</span>
 </div>
+<div class="row indent">
+<span>A+ (final numerical score not revealed)</span>
+</div>
 
 <div class="row">
 <span>XM522 Multivariable Integral Calculus</span>
 <span>Fall 2026</span>
+</div>
+<div class="row indent">
+<span>107%</span>
 </div>
 </div>
 
