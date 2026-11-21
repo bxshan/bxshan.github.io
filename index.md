@@ -144,6 +144,29 @@ title: Boxuan Shan Resume
 
 ## RESEARCH
 
+<div class="keep-together">
+<div class="row">
+<strong>Exact Pre-training Exposure as a Predictor of Abstention in Large Language Models</strong>
+<span>October 2026 – Present</span>
+</div>
+<div class="subtext">
+<div class="row">
+<span>Independent Research — selected to compete at the 2027 Synopsys Science &amp; Technology Championship (ISEF-affiliated)</span>
+</div>
+<div class="row indent">
+<span>Investigates whether an LLM's decision to abstain tracks an entity's exact pre-training frequency more closely than popularity proxies such as Wikipedia page views, using infini-gram counts over OLMo 2's fully open pre-training corpus</span>
+</div>
+<div class="row indent">
+<span>Compiled entity registers from public records across 4 domains (8,977 schools, 31,830 towns, 33,366 plants, 3,969 drugs) to span the long tail of exposure</span>
+</div>
+<div class="row indent">
+<span>Experimental design covers OLMo 2 models from 7B to 32B parameters, record-grounding and missing-field controls, absolute vs. within-domain relative exposure, and hidden-state probing with activation steering</span>
+</div>
+</div>
+</div>
+
+<br/>
+
 <div class="row">
 <strong>Bias Transfer in Large Language Models through Supervised Fine-Tuning <a href="https://github.com/bxshan/research2026" target="_blank" aria-label="GitHub"> ➤ </a>
 </strong>
@@ -162,6 +185,28 @@ title: Boxuan Shan Resume
 </div>
 <div class="row indent">
 <span>Found that corpus-level bias scores do not predict fine-tuned model bias, showing why LLM-as-Judge evaluations must separate factual accuracy from biased framing</span>
+</div>
+</div>
+
+<br/>
+
+<div class="row">
+<strong>US K–12 Schools: An Open Pretraining Dataset <a href="https://huggingface.co/datasets/SchoolData/us-k12-schools" target="_blank" aria-label="Hugging Face"> ➤ </a>
+</strong>
+<span>June 2026 – Present</span>
+</div>
+<div class="subtext">
+<div class="row">
+<span>Independent project — publicly released on Hugging Face under CC BY-SA 4.0; 200+ downloads as of November 2026</span>
+</div>
+<div class="row indent">
+<span>Built a sourced encyclopedic text record for every one of the 122,476 US K–12 schools (~98M characters), addressing the uneven coverage of schools in public pretraining text</span>
+</div>
+<div class="row indent">
+<span>Matched federal NCES records (public CCD and private PSS) to Wikipedia, keeping verified articles for 15,163 schools (12.4%) and generating text deterministically from NCES data for the rest</span>
+</div>
+<div class="row indent">
+<span>Rejected unreliable matches with a grade-level consistency gate and pinned each article to an exact Wikipedia revision for license attribution</span>
 </div>
 </div>
 
@@ -301,6 +346,7 @@ title: Boxuan Shan Resume
 
 <br/>
 
+<div class="keep-together">
 <div class="row">
 <strong>HarkerDev - Technical Member
 <a href="https://dev.harker.org/" target="_blank" aria-label="HarkerDev website">
@@ -325,6 +371,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="row indent">
 <span>Redacted PII (incl. phone numbers, student names, and message contents) from production logs</span>
+</div>
 </div>
 </div>
 

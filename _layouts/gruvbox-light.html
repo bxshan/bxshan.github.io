@@ -351,6 +351,11 @@
         break-inside: avoid;
       }
 
+      /* Never leave a section heading alone at the bottom of a page. */
+      h2 {
+        break-after: avoid;
+      }
+
       /* "Official" black & white serif variant (added via the pdf-bw class on
          <html>): white page, black text, serif font — overrides the Gruvbox
          theme. Even margins come from @page margin: 1.5cm (per-page, so they
