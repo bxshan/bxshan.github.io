@@ -265,12 +265,20 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row">
-<strong>Calico Gold Brick (top 6 US, top 8 pre-college, top 9 int'l)</strong>
+<strong>Calico Gold Brick (top 6 US, top 8 pre-college, top 9 int'l)
+<a href="certificates/calico-fa26.pdf" target="_blank" aria-label="CALICO Fall 2026 certificate">
+  ➤
+</a>
+</strong>
 <span>2026 Fall</span>
 </div>
 
 <div class="row">
-<strong>Calico Gold Brick (top 11 US, top 16 pre-college, top 20 int'l)</strong>
+<strong>Calico Gold Brick (top 11 US, top 16 pre-college, top 20 int'l)
+<a href="certificates/calico-sp26.pdf" target="_blank" aria-label="CALICO Spring 2026 certificate">
+  ➤
+</a>
+</strong>
 <span>2026 Spring</span>
 </div>
 
