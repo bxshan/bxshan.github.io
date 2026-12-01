@@ -256,7 +256,8 @@ title: Boxuan Shan Resume
 
 ---
 
-## ACHIEVEMENTS
+<div class="keep-together">
+<h2>ACHIEVEMENTS</h2>
 
 <div class="row">
 <strong>USACO Gold Division</strong>
@@ -264,13 +265,19 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row">
+<strong>Calico Gold Brick (top 6 US, top 8 pre-college, top 9 int'l)</strong>
+<span>2026 Fall</span>
+</div>
+
+<div class="row">
 <strong>Calico Gold Brick (top 11 US, top 16 pre-college, top 20 int'l)</strong>
-<span>2025 Spring</span>
+<span>2026 Spring</span>
 </div>
 
 <div class="row">
 <strong>SSAT Perfect Score</strong>
 <span>2022</span>
+</div>
 </div>
 
 ---
