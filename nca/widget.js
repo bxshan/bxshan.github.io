@@ -19,9 +19,25 @@
   else start();
   function start() {
   const H = W.H, Wd = W.W, CH = W.ch, HID = W.hid, POS = W.pos || 0, STEPS_PER_FRAME = 2.5, BRUSH = 9;   // fractional: frames alternate 2 and 3 steps
-  // dark theme: background #282828, name #89b482; light theme: #f2e5bc, #4c7a5d
-  const DBG = [40, 40, 40], DFG = [137, 180, 130], LBG = [242, 229, 188], LFG = [76, 122, 93];
-  const slope = DBG.map((d, i) => (LFG[i] - LBG[i]) / (DFG[i] - d));
+  // The rule draws the dark theme: name #89b482 on background #282828. For each
+  // pixel and colour channel, "ink" says how far the drawn colour sits from that
+  // background towards that name colour (0 = background, 1 = name). The page shows
+  // the pixel as  background + ink * (heading colour - background), using the
+  // page's current colours, read each frame. The canvas does not paint the
+  // background itself: a pixel's opacity is its largest ink, and its colour is
+  // chosen so that, laid over the page, it gives exactly that blend. Plain card
+  // pixels (ink about 0) are therefore see-through, and the page's own background
+  // shows around the letters at every moment of the site's 0.3 s theme fade, so
+  // no edge can appear around the name.
+  const DBG = [40, 40, 40].map(v => v / 255), DFG = [137, 180, 130].map(v => v / 255);
+  const DIR = DFG.map((f, i) => f - DBG[i]);
+  const rgbOf = c => (c.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+  const pageColours = () => {                                // [background, heading], 0-1
+    const bg = rgbOf(getComputedStyle(document.body).backgroundColor);
+    const fg = rgbOf(getComputedStyle(cv.parentElement).color);
+    if (bg.length < 3 || fg.length < 3) return [DBG, DFG];  // unreadable colour: draw as trained
+    return [bg.map(v => v / 255), fg.map(v => v / 255)];
+  };
 
   async function main() {
     // no WebGL: show the text name (the CPU backend would take seconds per step)
@@ -57,7 +73,6 @@
     const w2 = tf.tensor2d(flat("w2.weight"), [CH, HID]).transpose();
     const alive = s => tf.maxPool(s.slice([0, 0, 0, 3], [1, H, Wd, 1]), 3, 1, "same").greater(0.1);
     const yy = tf.range(0, H).reshape([1, H, 1, 1]), xx = tf.range(0, Wd).reshape([1, 1, Wd, 1]);
-    const lightA = tf.tensor1d(slope), lightB = tf.tensor1d(LBG.map((b, i) => (b - DBG[i] * slope[i]) / 255));
 
     let x, stepCount = 0, justSeeded = true;
     const reset = () => {
@@ -111,11 +126,13 @@
       const img = tf.tidy(() => {
         const s = x.slice([0, 0, 0, 0], [1, H, Wd, 4]).squeeze([0]);
         const a = s.slice([0, 0, 3], [H, Wd, 1]).clipByValue(0, 1);
-        let rgb = s.slice([0, 0, 0], [H, Wd, 3]).div(a.maximum(0.1)).clipByValue(0, 1);   // stored colour is premultiplied
+        const rgb = s.slice([0, 0, 0], [H, Wd, 3]).div(a.maximum(0.1)).clipByValue(0, 1);   // stored colour is premultiplied
         const shown = a.sub(0.3).mul(2.5).clipByValue(0, 1);   // hide the faint specks outside the card (alpha < 0.3)
-        if (document.documentElement.getAttribute("data-theme") !== "dark")
-          rgb = rgb.mul(lightA).add(lightB).clipByValue(0, 1);
-        return tf.concat([rgb, shown], 2);
+        const [bg, fg] = pageColours().map(c => tf.tensor1d(c));
+        const ink = rgb.sub(tf.tensor1d(DBG)).div(tf.tensor1d(DIR));          // per channel
+        const op = ink.max(2, true).clipByValue(0, 1);                         // the pixel's opacity
+        const col = bg.add(ink.div(op.maximum(1e-3)).mul(fg.sub(bg))).clipByValue(0, 1);
+        return tf.concat([col, shown.mul(op)], 2);
       });
       await tf.browser.toPixels(img, cv);
       img.dispose();
