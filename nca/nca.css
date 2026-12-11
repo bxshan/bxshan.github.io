@@ -1,0 +1,16 @@
+/* Growing-name automaton (widget.js). The canvas shows only once the page
+   has added class nca-on to <html>; otherwise, and in print, the text name. */
+#nca-name { display: none; width: 204px; height: 54px; cursor: crosshair; touch-action: none; }  /* 1.25x the name's size */
+.nca-on #nca-name { display: inline-block; }
+.nca-on .nca-h3 { line-height: 0; }
+.nca-on .nca-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media print {
+  .nca-on #nca-name { display: none; }
+  .nca-on .nca-h3 { line-height: inherit; }
+  .nca-on .nca-text { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+}
+/* the site's Color PDF measures the page height under html.pdf-measure (not in
+   print mode); measure it with the text name too, so the height matches print */
+html.pdf-measure.nca-on #nca-name { display: none; }
+html.pdf-measure.nca-on .nca-h3 { line-height: inherit; }
+html.pdf-measure.nca-on .nca-text { position: static; width: auto; height: auto; overflow: visible; clip: auto; }

@@ -4,7 +4,8 @@ title: Boxuan Shan Resume
 ---
 
 <div class="center">
-  <h3>Boxuan Shan</h3>
+  <h3 class="nca-h3"><canvas id="nca-name" hidden></canvas><span class="nca-text">Boxuan Shan</span></h3><script>document.documentElement.classList.add("nca-on")</script>
+  <link rel="stylesheet" href="nca/nca.css">
   <p>Cupertino, California • <a href="https://github.com/bxshan">github.com/bxshan</a></p>
   <p><code><a href="mailto:boxuan.shan@gmail.com">boxuan.shan@gmail.com</a> • 857 413 1628</code></p>
   <p><i>Junior at The Harker School focused on machine learning, competitive programming, and mathematics. Independent ML researcher applying machine learning to real-world problems, with professional experience in investment research. Works in Python, C++, Java, Docker, Git, etc.</i></p>
@@ -426,3 +427,7 @@ title: Boxuan Shan Resume
   <button class="download-pdf" data-variant="" title="Download as PDF (color)">⤓ Color PDF</button>
   <button class="download-pdf" data-variant="pdf-bw" title="Download the official black &amp; white printable résumé">⤓ Official</button>
 </div>
+
+<script src="nca/tf.min.js"></script>
+<script src="nca/weights.js"></script>
+<script src="nca/widget.js"></script>
