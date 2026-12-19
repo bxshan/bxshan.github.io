@@ -378,7 +378,7 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row">
-<span>Flask · Docker · SQLAlchemy · pytest · Google Sheets API · Twilio API · Git · Linux · LaTeX</span>
+<span>Docker · pytest · Git · Linux · LaTeX</span>
 </div>
 
 ---
