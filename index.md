@@ -8,7 +8,7 @@ title: Boxuan Shan Resume
   <link rel="stylesheet" href="nca/nca.css">
   <p>Cupertino, California • <a href="https://github.com/bxshan">github.com/bxshan</a></p>
   <p><code><a href="mailto:boxuan.shan@gmail.com">boxuan.shan@gmail.com</a> • 857 413 1628</code></p>
-  <p><i>Junior at The Harker School focused on machine learning, competitive programming, and mathematics. Independent ML researcher applying machine learning to real-world problems, with professional experience in investment research. Works in Python, C++, Java, Docker, Git, etc.</i></p>
+  <p><i>Junior at The Harker School focused on machine learning, competitive programming, and mathematics. Independent researcher with a peer-reviewed workshop paper and a public dataset; writes contest problems. Works in Python, C++, and Java.</i></p>
 </div>
 
 ---
@@ -208,13 +208,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Conducted with mentorship from Dr. Françeska Xhakaj of Carnegie Mellon University, through Pioneer Academics</span>
-</div>
-<div class="row indent">
-<span>Built a linear-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (Amazon Mechanical Turk labels), achieving 80% accuracy, 76% precision, 89% recall, and a 13% false-positive rate</span>
-</div>
-<div class="row indent">
-<span>Demonstrated scalable automated detection of malicious edits for the largest volunteer-edited online encyclopedia</span>
+<span>Mentored by Dr. Françeska Xhakaj of Carnegie Mellon University through Pioneer Academics; built and evaluated a linear-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (80% accuracy, 76% precision, 89% recall, 13% false-positive rate)</span>
 </div>
 </div>
 
@@ -362,12 +356,6 @@ title: Boxuan Shan Resume
 <div class="subtext">
 <div class="row">
 <span>One of 17 total students accepted. Lower School pickup application coordinating dismissal for 300+ families.</span>
-</div>
-<div class="row indent">
-<span>Containerized Flask application with Docker for reproducible deployment</span>
-</div>
-<div class="row indent">
-<span>Built unit, integration, and regression tests with pytest</span>
 </div>
 <div class="row indent">
 <span>Unify timezone handling, correcting a daily dismissal-sheet reset that ran on server time instead of local time</span>
