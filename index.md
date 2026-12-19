@@ -72,12 +72,12 @@ title: Boxuan Shan Resume
 <div class="indent">
 <div class="row">
 <span>Compilers & Interpreters</span>
-<span>2025 - 2026</span>
+<span>2025 – 2026</span>
 </div>
 
 <div class="row">
 <span>Computer Architecture, Expert Systems, Discrete Mathematics, Differential Equations</span>
-<span>2026 - 2027</span>
+<span>2026 – 2027</span>
 </div>
 
 </div>
@@ -159,7 +159,7 @@ title: Boxuan Shan Resume
 <div class="row">
 <strong>Bias Transfer in Large Language Models through Supervised Fine-Tuning <a href="https://github.com/bxshan/research2026" target="_blank" aria-label="GitHub"> ➤ </a>
 </strong>
-<span>October 2025 – Present</span>
+<span>October 2025 – October 2026</span>
 </div>
 <div class="subtext">
 <div class="row">
@@ -287,9 +287,6 @@ title: Boxuan Shan Resume
 <div class="row indent">
 <details class="problem">
 <summary>GPL 2026, "Concert Planning II"
-<a href="https://codeforces.com/group/KnOSBeoKK2/contest/712384/problem/H" target="_blank" aria-label="Concert Planning II on Codeforces">
-  ➤
-</a>
 </summary>
 <div class="statement">
 <p>Boxuan is an aspiring K-Pop star planning her concerts in California. The state can be thought of as a <strong>forest</strong> of <var>N</var> cities with <var>M</var> (0 ≤ <var>M</var> ≤ <var>N</var> − 1) roads between them. A forest is a collection of one or more disconnected components that are <strong>tree</strong> graphs.</p>
