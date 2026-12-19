@@ -1,3 +1,7 @@
 .DS_Store
 preview.py
 preview.html
+# One-page CV for cold emails: kept local, never published.
+cv.md
+cv.pdf
+cv_pdf.py

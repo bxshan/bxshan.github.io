@@ -21,7 +21,7 @@ title: Boxuan Shan Resume
 
 <div class="subtext">
 <div class="row">
-<span>Freshman GPA 4.23 (weighted)</span>
+<span>Freshman GPA 4.24 (weighted)</span>
 </div>
 <div class="row">
 <span>Sophomore GPA 4.43 (weighted)</span>
@@ -167,13 +167,13 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row indent">
-<span>Designed and ran a controlled fine-tuning study on Llama 3.2 3B Instruct across 3 corpora (NELA-GT, NELA-PS, and US high-school Wikipedia articles), producing and evaluating 4 models on 1,200 completions across 15 salient-topic prompts</span>
+<span>Designed and ran a controlled fine-tuning study on Llama 3.2 3B Instruct across 4 corpora (NELA-GT, its high-bias subset NELA-GT-HB, NELA-PS, and US high-school Wikipedia articles), evaluating 5 models (4 fine-tuned plus the base) on 1,500 completions across 15 salient-topic prompts</span>
 </div>
 <div class="row indent">
 <span>Scored output bias with an LLM-as-Judge rubric and Word Embedding Association Test (WEAT) effect sizes, isolating overfitting and content hallucination as primary drivers of measured bias</span>
 </div>
 <div class="row indent">
-<span>Found that corpus-level bias scores do not predict fine-tuned model bias, showing why LLM-as-Judge evaluations must separate factual accuracy from biased framing</span>
+<span>Found that corpus-level bias did not predict fine-tuned model bias: the judge scored fabricated facts as bias (36.9% of the Wikipedia model's completions contained them, and its bias score tracked its hallucination rate across prompts, r = 0.94)</span>
 </div>
 </div>
 
@@ -186,7 +186,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Independent project — publicly released on Hugging Face under CC BY-SA 4.0; 200+ downloads as of November 2026</span>
+<span>Independent project — publicly released on Hugging Face under CC BY-SA 4.0; 300+ downloads as of December 2026</span>
 </div>
 <div class="row indent">
 <span>Built a sourced encyclopedic text record for every one of the 122,476 US K–12 schools (~98M characters), addressing the uneven coverage of schools in public pretraining text</span>
@@ -208,7 +208,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Mentored by Dr. Françeska Xhakaj of Carnegie Mellon University through Pioneer Academics; built and evaluated a linear-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (80% accuracy, 76% precision, 89% recall, 13% false-positive rate)</span>
+<span>Mentored by Dr. Françeska Xhakaj of Carnegie Mellon University through Pioneer Academics; built and evaluated a logistic-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (80% accuracy, 76% precision, 89% recall, 13% false-positive rate)</span>
 </div>
 </div>
 
