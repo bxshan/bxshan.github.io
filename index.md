@@ -129,18 +129,6 @@ title: Boxuan Shan Resume
 </div>
 </div>
 
-<br/>
-
-<div class="row">
-<strong>USACO Courses w/ X-Camp (602H)</strong>
-</div>
-<div class="subtext">
-<div class="row">
-<span>Topics include dynamic programming, graph and tree algorithms, DSU, MST, and combinatorics</span>
-<span>January 2025 – Present</span>
-</div>
-</div>
-
 ---
 
 ## RESEARCH
@@ -245,13 +233,13 @@ title: Boxuan Shan Resume
 
 <div class="subtext">
 <div class="row indent">
-<span>Researched and authored investment reports on target sectors, informing leadership decisions on emerging opportunities</span>
+<span>Researched target sectors and wrote investment reports for the firm's leadership</span>
 </div>
 <div class="row indent">
-<span>Produced underlying research for 2 promotional videos and 3 articles that expanded Next Capital’s market visibility</span>
+<span>Did the background research for 2 promotional videos and 3 published articles</span>
 </div>
 <div class="row indent">
-<span>Conducted market research and field analysis to support incubated portfolio projects</span>
+<span>Carried out market research and field analysis for incubated portfolio projects</span>
 </div>
 </div>
 
@@ -282,11 +270,6 @@ title: Boxuan Shan Resume
 </strong>
 <span>2026 Spring</span>
 </div>
-
-<div class="row">
-<strong>SSAT Perfect Score</strong>
-<span>2022</span>
-</div>
 </div>
 
 ---
@@ -309,7 +292,11 @@ title: Boxuan Shan Resume
 </div>
 <div class="row indent">
 <details class="problem">
-<summary>GPL 2026, "Concert Planning II"</summary>
+<summary>GPL 2026, "Concert Planning II"
+<a href="https://codeforces.com/group/KnOSBeoKK2/contest/712384/problem/H" target="_blank" aria-label="Concert Planning II on Codeforces">
+  ➤
+</a>
+</summary>
 <div class="statement">
 <p>Boxuan is an aspiring K-Pop star planning her concerts in California. The state can be thought of as a <strong>forest</strong> of <var>N</var> cities with <var>M</var> (0 ≤ <var>M</var> ≤ <var>N</var> − 1) roads between them. A forest is a collection of one or more disconnected components that are <strong>tree</strong> graphs.</p>
 <p>Each city has fans, who are either <span class="excited">excited</span> or <span class="tired">tired</span> of her singing.</p>
