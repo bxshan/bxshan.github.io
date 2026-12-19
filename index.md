@@ -140,7 +140,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Independent Research — selected to compete at the 2027 Synopsys Science &amp; Technology Championship (ISEF-affiliated)</span>
+<span>Independent Research — selected by The Harker School to enter the 2027 Synopsys Science &amp; Technology Championship (ISEF-affiliated)</span>
 </div>
 <div class="row indent">
 <span>Investigates whether an LLM's decision to abstain tracks an entity's exact pre-training frequency more closely than popularity proxies such as Wikipedia page views, using infini-gram counts over OLMo 2's fully open pre-training corpus</span>
@@ -163,7 +163,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Independent Research, sole author — accepted to the AACL-IJCNLP 2026 Student Research Workshop (peer-reviewed, non-archival)</span>
+<span>Independent Research, sole author — accepted to the AACL-IJCNLP 2026 Student Research Workshop (peer-reviewed; archival proceedings forthcoming)</span>
 </div>
 
 <div class="row indent">
