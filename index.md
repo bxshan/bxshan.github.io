@@ -253,7 +253,7 @@ title: Boxuan Shan Resume
   ➤
 </a>
 </strong>
-<span>2026 Fall</span>
+<span>Fall 2026</span>
 </div>
 
 <div class="row">
@@ -262,7 +262,7 @@ title: Boxuan Shan Resume
   ➤
 </a>
 </strong>
-<span>2026 Spring</span>
+<span>Spring 2026</span>
 </div>
 </div>
 
