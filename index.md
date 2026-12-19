@@ -167,7 +167,7 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row indent">
-<span>Designed and ran a controlled fine-tuning study on Llama 3.2 3B Instruct across 4 corpora (NELA-GT, its high-bias subset NELA-GT-HB, NELA-PS, and US high-school Wikipedia articles), evaluating 5 models (4 fine-tuned plus the base) on 1,500 completions across 15 salient-topic prompts</span>
+<span>Designed and ran a controlled fine-tuning study on Llama 3.2 3B Instruct across 4 corpora (<span style="white-space: nowrap">NELA-GT</span>, its high-bias subset <span style="white-space: nowrap">NELA-GT-HB</span>, <span style="white-space: nowrap">NELA-PS</span>, and US high-school Wikipedia articles), evaluating 5 models (4 fine-tuned plus the base) on 1,500 completions across 15 salient-topic prompts</span>
 </div>
 <div class="row indent">
 <span>Scored output bias with an LLM-as-Judge rubric and Word Embedding Association Test (WEAT) effect sizes, isolating overfitting and content hallucination as primary drivers of measured bias</span>
@@ -248,7 +248,7 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row">
-<strong>Calico Gold Brick (top 6 US, top 8 pre-college, top 9 int'l)
+<strong>CALICO Gold Brick (top 6 US, top 8 pre-college, top 9 int'l)
 <a href="certificates/calico-fa26.pdf" target="_blank" aria-label="CALICO Fall 2026 certificate">
   ➤
 </a>
@@ -257,7 +257,7 @@ title: Boxuan Shan Resume
 </div>
 
 <div class="row">
-<strong>Calico Gold Brick (top 11 US, top 16 pre-college, top 20 int'l)
+<strong>CALICO Gold Brick (top 11 US, top 16 pre-college, top 20 int'l)
 <a href="certificates/calico-sp26.pdf" target="_blank" aria-label="CALICO Spring 2026 certificate">
   ➤
 </a>
@@ -272,7 +272,7 @@ title: Boxuan Shan Resume
 
 
 <div class="row">
-<strong>Harker Programming Club (HPC) - Problem Writer
+<strong>Harker Programming Club (HPC) — Problem Writer
 <a href="https://sites.google.com/students.harker.org/harkerprogrammingclub/home/" target="_blank" aria-label="HPC website">
   ➤
 </a>
@@ -311,7 +311,7 @@ title: Boxuan Shan Resume
 <br/>
 
 <div class="row">
-<strong>TeamsCode - Problem Writer
+<strong>TeamsCode — Problem Writer
 <a href="https://www.teamscode.org/" target="_blank" aria-label="TeamsCode website">
   ➤
 </a>
@@ -345,7 +345,7 @@ title: Boxuan Shan Resume
 
 <div class="keep-together">
 <div class="row">
-<strong>HarkerDev - Technical Member
+<strong>HarkerDev — Technical Member
 <a href="https://dev.harker.org/" target="_blank" aria-label="HarkerDev website">
   ➤
 </a>
@@ -374,7 +374,11 @@ title: Boxuan Shan Resume
 <span>Python (USACO, AI/ML) · C++ (USACO) · Java (AP Computer Science A, data structures)</span>
 </div>
 <div class="row">
-<span>Flask · Docker · SQLAlchemy · pytest · Google Sheets API · Twilio API · Git</span>
+<span>PyTorch · Hugging Face Transformers · LoRA fine-tuning (PEFT) · pandas · NumPy</span>
+</div>
+
+<div class="row">
+<span>Flask · Docker · SQLAlchemy · pytest · Google Sheets API · Twilio API · Git · Linux · LaTeX</span>
 </div>
 
 ---
