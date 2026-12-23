@@ -204,7 +204,7 @@ title: Boxuan Shan Resume
 <div class="row">
 <strong>Developing a Machine Learning Algorithm for Wikipedia Vandalism Detection <a href="https://github.com/bxshan/wikipedia_vandalism_detection" target="_blank" aria-label="GitHub"> ➤ </a>
 </strong>
-<span>Summer 2024</span>
+<span>March 2024 – July 2024</span>
 </div>
 <div class="subtext">
 <div class="row">
