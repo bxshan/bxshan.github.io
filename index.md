@@ -157,23 +157,23 @@ title: Boxuan Shan Resume
 <br/>
 
 <div class="row">
-<strong>Bias Transfer in Large Language Models through Supervised Fine-Tuning <a href="https://github.com/bxshan/research2026" target="_blank" aria-label="GitHub"> ➤ </a>
+<strong><a href="https://aclanthology.org/2026.aacl-srw.18/" target="_blank">Bias Transfer in Large Language Models through Supervised Fine-Tuning</a> · <a href="https://github.com/bxshan/research2026" target="_blank">Code</a>
 </strong>
 <span>October 2025 – October 2026</span>
 </div>
 <div class="subtext">
 <div class="row">
-<span>Independent Research, sole author — accepted to the AACL-IJCNLP 2026 Student Research Workshop (peer-reviewed; archival proceedings forthcoming)</span>
+<span>Independent Research, sole author — published in the peer-reviewed proceedings of the AACL–IJCNLP 2026 Student Research Workshop, pp. 180–194</span>
 </div>
 
 <div class="row indent">
-<span>Designed and ran a controlled fine-tuning study on Llama 3.2 3B Instruct across 4 corpora (<span style="white-space: nowrap">NELA-GT</span>, its high-bias subset <span style="white-space: nowrap">NELA-GT-HB</span>, <span style="white-space: nowrap">NELA-PS</span>, and US high-school Wikipedia articles), evaluating 5 models (4 fine-tuned plus the base) on 1,500 completions across 15 salient-topic prompts</span>
+<span>Fine-tuned Llama 3.2 3B Instruct on 4 corpora (<span style="white-space: nowrap">NELA-GT</span>, its high-bias subset <span style="white-space: nowrap">NELA-GT-HB</span>, <span style="white-space: nowrap">NELA-PS</span>, and Wikipedia articles on US high schools) and evaluated the 4 fine-tuned models and the base model on 1,500 completions across 15 prompts</span>
 </div>
 <div class="row indent">
-<span>Scored output bias with an LLM-as-Judge rubric and Word Embedding Association Test (WEAT) effect sizes, isolating overfitting and content hallucination as primary drivers of measured bias</span>
+<span>Scored completions with an LLM judge and measured word associations with the Word Embedding Association Test (WEAT). Across the 4 corpora, corpus bias scores did not reliably predict the judge’s output bias scores</span>
 </div>
 <div class="row indent">
-<span>Found that corpus-level bias did not predict fine-tuned model bias: the judge scored fabricated facts as bias (36.9% of the Wikipedia model's completions contained them, and its bias score tracked its hallucination rate across prompts, r = 0.94)</span>
+<span>For the Wikipedia model, the judge’s mean bias score tracked its hallucination flag rate across prompts (r = 0.94). The judge flagged 44.3% of completions for hallucination (36.9% after adjusting for flag precision)</span>
 </div>
 </div>
 
