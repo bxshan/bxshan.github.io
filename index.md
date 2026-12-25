@@ -6,8 +6,7 @@ title: Boxuan Shan Resume
 <div class="center">
   <h3 class="nca-h3"><canvas id="nca-name" hidden></canvas><span class="nca-text">Boxuan Shan</span></h3><script>document.documentElement.classList.add("nca-on")</script>
   <link rel="stylesheet" href="nca/nca.css">
-  <p>Cupertino, California • <a href="https://github.com/bxshan">github.com/bxshan</a></p>
-  <p><code><a href="mailto:boxuan.shan@gmail.com">boxuan.shan@gmail.com</a> • 857 413 1628</code></p>
+  <p>Cupertino, California • <a href="https://github.com/bxshan">github.com/bxshan</a> • <a href="mailto:boxuan.shan@gmail.com">boxuan.shan@gmail.com</a></p>
   <p><i>Junior at The Harker School focused on machine learning, competitive programming, and mathematics. Independent researcher with a peer-reviewed workshop paper and a public dataset; writes contest problems. Works in Python, C++, and Java.</i></p>
 </div>
 
