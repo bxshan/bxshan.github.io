@@ -207,7 +207,7 @@ title: Boxuan Shan Resume
 </div>
 <div class="subtext">
 <div class="row">
-<span>Mentored by Dr. Françeska Xhakaj of Carnegie Mellon University through Pioneer Academics; built and evaluated a logistic-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (80% accuracy, 76% precision, 89% recall, 13% false-positive rate)</span>
+<span>Mentored by Dr. Françeska Xhakaj of Carnegie Mellon University through Pioneer Academics; built and evaluated a logistic-regression classifier on the English-Wikipedia PAN-WVC-10 dataset (80% accuracy, 76% precision, 89% recall)</span>
 </div>
 </div>
 
